@@ -1,0 +1,350 @@
+Intel Core is a line of multi-core (with the exeption of Core Solo and Core 2 Solo) central processing units (CPUs) for midrange, embedded, workstation, high-end, enthusiast, gaming computer and entry-level server markets marketed by Intel Corporation. These processors displaced the existing mid- to high-end Pentium processors at the time of their introduction, moving the Pentium to the mid-range budget market. Identical or more capable versions of Core processors are also sold as Xeon processors for the server and workstation markets.
+Core was launched in January 2006 as a mobile-only series, consisting of single-core and dual-core models. It was then succeeded later in July by the Core 2 series, which included both desktop and mobile processors with up to four cores, and introduced 64-bit support.
+A new naming scheme was introduced in 2023, consisting of Core 3, Core 5, and Core 7 for mid-range to high-end processors, and Core Ultra 5, Core Ultra 7, and Core Ultra 9 for super-high-end processors, respectively succeeding the Core i3, i5, i7, and i9, which had been manufactured for desktops and laptops from 2008 to 2024.
+
+
+== History ==
+Although Intel Core is a brand that promises no internal consistency or continuity, the processors within this family have been broadly similar.
+The first products receiving this designation were the Core Solo and Core Duo Yonah processors for mobile from the Pentium M design tree, fabricated at 65 nm and brought to market in January 2006. These are substantially different in design than the rest of the Intel Core product group, having derived from the Pentium Pro lineage that predated Pentium 4.
+The first Intel Core desktop processor—and typical family member—came from the Conroe iteration, a 65 nm dual-core design brought to market in July 2006, based on the Intel Core microarchitecture with substantial enhancements in micro-architectural efficiency and performance, outperforming Pentium 4 across the board (or near to it), while operating at drastically lower clock rates. Maintaining high instructions per cycle (IPC) on a deeply pipelined and resourced out-of-order execution engine has remained a constant fixture of the Intel Core product group ever since.
+The new substantial bump in microarchitecture came with the introduction of the 45 nm Bloomfield desktop processor in November 2008 on the Nehalem architecture, whose main advantage came from redesigned I/O and memory systems featuring the new Intel QuickPath Interconnect and an integrated memory controller supporting up to three channels of DDR3 memory.
+Subsequent performance improvements have tended toward making additions rather than profound changes, such as adding the Advanced Vector Extensions (AVX) instruction set extensions to Sandy Bridge, first released on 32 nm in January 2011. Time has also brought improved support for virtualization and a trend toward higher levels of system integration and management functionality (and along with that, increased performance) through the ongoing evolution of facilities such as Intel Active Management Technology (iAMT).
+As of 2017, the Core brand comprised four product lines – the entry level i3, the mainstream i5, the high-end i7, and the "enthusiast" i9. Core i7 was introduced in 2008, followed by i5 in 2009, and i3 in 2010. The first Core i9 models were released in 2017.
+In June 2023, Intel announced that the letter (or moniker) "i" in Core branding would be dropped, making it "Core 3/5/7/9". The company would introduce the "Ultra" branding for high-end processors as well. The new naming scheme debuted with the launch of Raptor Lake-U Refresh and Meteor Lake processors in 2024, using the "Core 3/5/7" branding for mainstream processors and "Core Ultra 5/7/9" branding for "premium" high-end processor.
+
+
+== Product lineup ==
+
+
+=== Core ===
+
+The original Core brand refers to Intel's 32-bit mobile dual-core x86 CPUs, which were derived from the Pentium M branded processors. The processor family used an enhanced version of the P6 microarchitecture. It emerged in parallel with the NetBurst microarchitecture (Intel P68) of the Pentium 4 brand, and was a precursor of the 64-bit Core microarchitecture of Core 2 branded CPUs. The Core brand had two branches: the Duo (dual-core) and Solo (single-core, which replaced the Pentium M brand of single-core mobile processor).
+Intel launched the Core brand on January 6, 2006, with the release of the 32-bit Yonah CPU – Intel's first dual-core mobile (low-power) processor. Its dual-core layout closely resembled two interconnected Pentium M branded CPUs packaged as a single die (piece) silicon chip (IC). Hence, the 32-bit microarchitecture of Core branded CPUs – contrary to its name – had more in common with Pentium M branded CPUs than with the subsequent 64-bit Core microarchitecture of Core 2 branded CPUs. Despite a major rebranding effort by Intel starting January 2006, some companies continued to market computers with the Yonah core marked as Pentium M.
+The Core series is also the first Intel processor used in an Apple Macintosh computer. The Core Duo was the CPU for the first generation MacBook Pro, while the Core Solo appeared in Apple's Mac Mini line. Core Duo signified the beginning of Apple's shift to Intel processors across the entire Mac line.
+In 2007, Intel began branding the Yonah CPUs intended for mainstream mobile computers as Pentium Dual-Core, not to be confused with the desktop 64-bit Core microarchitecture CPUs also branded as Pentium Dual-Core.
+September 2007 and January 4, 2008 marked the discontinuation of a number of Core branded CPUs including several Core Solo, Core Duo, Celeron and one Core 2 Quad products.
+
+
+==== Core Solo ====
+Intel Core Solo (product code 80538) uses the same two-core die as the Core Duo, but features only one active core. Depending on demand, Intel may also simply disable one of the cores to sell the chip at the Core Solo price—this requires less effort than launching and maintaining a separate line of CPUs that physically only have one core. Intel had used the same strategy previously with the 486 CPU in which early 486SX CPUs were in fact manufactured as 486DX CPUs but with the FPU disabled.
+
+
+==== Core Duo ====
+Intel Core Duo (product code 80539) consists of two cores on one die, a 2 MB L2 cache shared by both cores, and an arbiter bus that controls both L2 cache and FSB (front-side bus) access.
+
+
+=== Core 2 ===
+
+The successor to Core is the mobile version of the Core 2 line of processors based on the Core microarchitecture, released on July 27, 2006 and produced through July 30, 2011. The release of the mobile version of Intel Core 2 marks the reunification of Intel's desktop and mobile product lines as Core 2 processors were released for desktops and notebooks, unlike the first Intel Core CPUs that were targeted only for notebooks (although they were used in some small form factor and all-in-one desktops, like the iMac and the Mac Mini).
+Unlike the original Core, Intel Core '2's are 64-bit processors, supporting Intel Extended Memory 64 Technology (EM64T), Intel's name at the time for AMD's 64-bit extensions of the x86 architecture. Another difference between the original Core Duo and the new Core 2 Duo is an increase in the amount of level 2 cache. The new Core 2 Duo has tripled the amount of on-board cache to 6 MB. Core 2 also introduced a quad-core performance variant to the single- and dual-core chips, branded Core 2 Quad, as well as an enthusiast variant, Core 2 Extreme. All three chips are manufactured at a 65 nm lithography, and in 2008, a 45 nm lithography and support front side bus speeds ranging from 533 MT/s to 1.6 GT/s. In addition, the 45 nm die shrink of the Core microarchitecture adds SSE4.1 support to all Core 2 microprocessors manufactured at a 45 nm lithography, therefore increasing the calculation rate of the processors.
+
+
+==== Core 2 Solo ====
+The Core 2 Solo, introduced in September 2007, is the successor to the Core Solo and is available only as an ultra-low-power mobile processor with 5.5 Watt thermal design power. The original U2xxx series "Merom-L" used a special version of the Merom chip with CPUID number 10661 (model 22, stepping A1) that only had a single core and was also used in some Celeron processors. The later SU3xxx are part of Intel's CULV range of processors in a smaller μFC-BGA 956 package but contain the same Penryn chip as the dual-core variants, with one of the cores disabled during manufacturing.
+
+
+==== Core 2 Duo ====
+
+The majority of the desktop and mobile Core 2 processor variants are Core 2 Duo with two processor cores on a single Merom, Conroe, Allendale, Penryn, or Wolfdale chip. These come in a wide range of performance and power consumption, starting with the relatively slow ultra-low-power Uxxxx (10 W) and low-power Lxxxx (17 W) versions, to the more performance oriented Pxxxx (25 W) and Txxxx (35 W) mobile versions and the Exxxx (65 W) desktop models. The mobile Core 2 Duo processors with an 'S' prefix in the name are produced in a smaller μFC-BGA 956 package, which allows building more compact laptops.
+Within each line, a higher number usually refers to a better performance, which depends largely on core and front-side bus clock frequency and amount of second level cache, which are model-specific. Core 2 Duo processors typically use the full L2 cache of 2, 3, 4, or 6 MB available in the specific stepping of the chip, while versions with the amount of cache reduced during manufacturing are sold for the low-end consumer market as Celeron or Pentium Dual-Core processors. Like those processors, some low-end Core 2 Duo models disable features such as Intel Virtualization Technology.
+
+
+==== Core 2 Quad ====
+Core 2 Quad processors are multi-chip modules consisting of two dies similar to those used in Core 2 Duo, forming a quad-core processor. This allows twice the performance of a dual-core processors at the same clock frequency in scenarios that take advantage of multi-threading.
+Initially, all Core 2 Quad models were versions of Core 2 Duo desktop processors, Kentsfield derived from Conroe and Yorkfield from Wolfdale, but later Penryn-QC was added as a high-end version of the mobile dual-core Penryn.
+The Xeon 32xx and 33xx processors are mostly identical versions of the desktop Core 2 Quad processors and can be used interchangeably.
+
+
+==== Core 2 Extreme ====
+Core 2 Extreme processors are enthusiast versions of Core 2 Duo and Core 2 Quad processors, usually with a higher clock frequency and an unlocked clock multiplier, which makes them especially attractive for overclocking. This is similar to earlier Pentium D processors labeled as Extreme Edition. Core 2 Extreme processors were released at a much higher price than their regular version, often $999 or more.
+
+
+=== Core i3/i5/i7/i9 series (2008–2023) ===
+Intel introduced a new tier-based naming scheme for its Core processors with the launch of the Nehalem microarchitecture in November 2008. Unlike earlier branding, these names no longer reflected specific technical features such as core count, but instead indicated relative performance levels: entry-level (i3), mid-range (i5), and high-end (i7). The tiers corresponded to the company's prior Intel Processor Rating system, which assigned three, four, and five stars to the Core lines, above the one- and two-star ratings for Celeron and Pentium, respectively. In 2017, Intel added a fourth tier with the introduction of the Core i9, positioned above the i7 as a premium high-performance option.
+
+
+==== 1st generation ====
+
+The Nehalem microarchitecture was introduced in November 2008. Common features of all Nehalem based processors include an integrated DDR3 memory controller as well as QuickPath Interconnect or PCI Express and Direct Media Interface on the processor replacing the aging quad-pumped Front Side Bus used in all earlier Core processors. All these processors have 256 KB L2 cache per core, plus up to 12 MB shared L3 cache. Because of the new I/O interconnect, chipsets and mainboards from previous generations can no longer be used with Nehalem-based processors.
+Intel intended the Core i3 as the new low end of the performance processor line from Intel, following the retirement of the Core 2 brand.
+The first Core i3 processors were launched on January 7, 2010.
+The first Nehalem based Core i3 was Clarkdale-based, with an integrated GPU and two cores. The same processor is also available as Core i5 and Pentium, with slightly different configurations.
+The Core i3-3xxM processors are based on Arrandale, the mobile version of the Clarkdale desktop processor. They are similar to the Core i5-4xx series but running at lower clock speeds and without Turbo Boost. According to an Intel FAQ they do not support Error Correction Code (ECC) memory. According to motherboard manufacturer Supermicro, if a Core i3 processor is used with a server chipset platform such as Intel 3400/3420/3450, the CPU supports ECC with UDIMM. According to a forum post, when asked, Intel confirmed that, although the Intel 5 series chipset supports non-ECC memory only with the Core i5 or i3 processors, using those processors on a motherboard with 3400 series chipsets it supports the ECC function of ECC memory. A limited number of motherboards by other companies also support ECC with Intel Core ix processors; the Asus P8B WS is an example, but it does not support ECC memory under Windows non-server operating systems.
+
+Lynnfield were the first Core i5 processors using the Nehalem microarchitecture, introduced on September 8, 2009, as a mainstream variant of the earlier Core i7. Lynnfield Core i5 processors have an 8 MB L3 cache, a DMI bus running at 2.5 GT/s and support for dual-channel DDR3-800/1066/1333 memory and have Hyper-threading disabled. The same processors with different sets of features (Hyper-threading and other clock frequencies) enabled are sold as Core i7-8xx and Xeon 3400-series processors, which should not be confused with high-end Core i7-9xx and Xeon 3500-series processors based on Bloomfield. A new feature called Turbo Boost Technology was introduced which maximizes speed for demanding applications, dynamically accelerating performance to match the workload.
+After Nehalem received a 32 nm Westmere die shrink, Arrandale, the dual-core mobile Core i5 processors and its desktop counterpart Clarkdale was introduced in January 2010, together with Core i7-6xx and Core i3-3xx processors based on the same architecture. Arrandale processors have integrated graphics capability. Core i3-3xx does not support for Turbo Boost, L3 cache in Core i5-5xx processors is reduced to 3 MB, while the Core i5-6xx uses the full cache, Clarkdale is sold as Core i5-6xx, along with related Core i3 and Pentium processors. It has Hyper-Threading enabled and the full 4 MB L3 cache.
+According to Intel "Core i5 desktop processors and desktop boards typically do not support ECC memory", but information on limited ECC support in the Core i3 section also applies to Core i5 and i7.
+
+The Core i7 brand targets the business and high-end consumer markets for both desktop and laptop computers, and is distinguished from the Core i3 (entry-level consumer), Core i5 (mainstream consumer), and Xeon (server and workstation) brands.
+Introduced in late 2008, Bloomfield was the first Core i7 processors based on the Nehalem architecture. The following year, Lynnfield desktop processors and Clarksfield mobile processors brought new quad-core Core i7 models based on the said architecture.
+After Nehalem received a 32 nm Westmere die shrink, Arrandale dual-core mobile processors were introduced in January 2010, followed by Core i7's first six-core desktop processor Gulftown on March 16, 2010. Both the regular Core i7 and the Extreme Edition are advertised as five stars in the Intel Processor Rating.
+The first-generation Core i7 uses two different sockets; LGA 1366 designed for high-end desktops and servers, and LGA 1156 used in low- and mid-end desktops and servers. In each generation, the highest-performing Core i7 processors use the same socket and QPI-based architecture as the medium-end Xeon processors of that generation, while lower-performing Core i7 processors use the same socket and PCIe/DMI/FDI architecture as the Core i5.
+"Core i7" is a successor to the Intel Core 2 brand. Intel representatives stated that they intended the moniker Core i7 to help consumers decide which processor to purchase as Intel releases newer Nehalem-based products in the future.
+
+
+==== 2nd generation ====
+
+In early 2011, Intel introduced a new microarchitecture named Sandy Bridge. This is the second generation of the Core processor microarchitecture. It kept all the existing brands from Nehalem, including Core i3/i5/i7, and introduced new model numbers. The initial set of Sandy Bridge processors includes dual- and quad-core variants, all of which use a single 32 nm die for both the CPU and integrated GPU cores, unlike the earlier microarchitectures. All Core i3/i5/i7 processors with the Sandy Bridge microarchitecture have a four-digit model number. With the mobile version, the thermal design power can no longer be determined from a one- or two-letter suffix but is encoded into the CPU number. Starting with Sandy Bridge, Intel no longer distinguishes the code names of the processor based on number of cores, socket or intended usage; they all use the same code name as the microarchitecture itself.
+Ivy Bridge is the codename for Intel's 22 nm die shrink of the Sandy Bridge microarchitecture based on tri-gate ("3D") transistors, introduced in April 2012.
+
+Released on January 20, 2011, the Core i3-2xxx line of desktop and mobile processors is a direct replacement of the 2010 "Clarkdale" Core i3-5xx and "Arrandale" Core i3-3xxM models, based on the new microarchitecture. While they require new sockets and chipsets, the user-visible features of the Core i3 are largely unchanged, including the lack of support for Turbo Boost and AES-NI. Unlike the Sandy Bridge-based Celeron and Pentium processors, the Core i3 line does support the new Advanced Vector Extensions. This particular processor is the entry-level processor of this new series of Intel processors.
+
+In January 2011, Intel released new quad-core Core i5 processors based on the "Sandy Bridge" microarchitecture at CES 2011. New dual-core mobile processors and desktop processors arrived in February 2011.
+The Core i5-2xxx line of desktop processors are mostly quad-core chips, with the exception of the dual-core Core i5-2390T, and include integrated graphics, combining the key features of the earlier Core i5-6xx and Core i5-7xx lines. The suffix after the four-digit model number designates unlocked multiplier (K), low-power (S) and ultra-low-power (T).
+The desktop CPUs now all have four non-SMT cores (like the i5-750), with the exception of the i5-2390T. The DMI bus runs at 5 GT/s.
+The mobile Core i5-2xxxM processors are all dual-core and hyper-threaded chips like the previous Core i5-5xxM series, and share most of the features with that product line.
+
+The Core i7 brand was the high-end for Intel's desktop and mobile processors, until the announcement of the i9 in 2017. Its Sandy Bridge models feature the largest amount of L3 cache and the highest clock frequency. Most of these models are very similar to their smaller Core i5 siblings. The quad-core mobile Core i7-2xxxQM/XM processors follow the previous "Clarksfield" Core i7-xxxQM/XM processors, but now also include integrated graphics.
+
+
+==== 3rd generation ====
+
+Ivy Bridge is the codename for a "third generation" line of processors based on the 22 nm manufacturing process developed by Intel. Mobile versions of the CPU were released in April 2012 following with desktop versions in September 2012.
+
+The Ivy Bridge-based Core-i3-3xxx line is a minor upgrade to 22 nm process technology and better graphics.
+
+
+==== 4th generation ====
+
+Haswell is the fourth generation Core processor microarchitecture, and was released in 2013.
+
+
+==== 5th generation ====
+
+Broadwell is the fifth generation Core processor microarchitecture, and was released by Intel on September 6, 2014, and began shipping in late 2014. It is the first to use a 14 nm chip. Additionally, mobile processors were launched in January 2015 and Desktop Core i5 and i7 processors were released in June 2015.
+Desktop processor (DT-Series)
+
+Mobile processors (U-Series)
+
+Mobile Processors (Y-Series)
+
+
+==== 6th generation ====
+
+
+===== Skylake =====
+
+Skylake is the sixth generation Core processor microarchitecture, and was launched in August 2015 before i9 series. Being the successor to the Broadwell line, it is a redesign using the same 14 nm manufacturing process technology; however the redesign has better CPU and GPU performance and reduced power consumption. Intel also disabled overclocking non -K processors.
+
+
+==== 7th generation ====
+
+
+===== Kaby Lake =====
+
+Kaby Lake is the codename for the 7th generation Core processor, and was launched in October 2016 (mobile chips) and January 2017 (desktop chips). With the latest generation of microarchitecture, Intel decided to produce Kaby Lake processors without using their "tick–tock" manufacturing and design model. Kaby Lake features the same Skylake microarchitecture and is fabricated using Intel's 14 nanometer manufacturing process technology.
+Built on an improved 14 nm process (14FF+), Kaby Lake features faster CPU clock speeds and Turbo frequencies. Beyond these process and clock speed changes, little of the CPU architecture has changed from Skylake, resulting in identical IPC.
+Kaby Lake features a new graphics architecture to improve performance in 3D graphics and 4K video playback. It adds native High-bandwidth Digital Content Protection 2.2 support, along with fixed function decode of H.264/MPEG-4 AVC, High Efficiency Video Coding Main and Main10/10-bit, and VP9 10-bit and 8-bit video. Hardware encode is supported for H.264/MPEG-4 AVC, HEVC Main10/10-bit, and VP9 8-bit video. VP9 10-bit encode is not supported in hardware. OpenCL 2.1 is now supported.
+Kaby Lake is the first Core architecture to support hyper-threading for the Pentium-branded desktop CPU SKU. Kaby Lake also features the first overclocking-enabled i3-branded CPU.
+Features common to desktop Kaby Lake CPUs:
+
+LGA 1151 socket
+DMI 3.0 and PCIe 3.0 interfaces
+Dual channel memory support in the following configurations: DDR3L-1600 1.35 V (32 GiB maximum) or DDR4-2400 1.2 V (64 GiB maximum)
+A total of 16 PCIe lanes
+The Core-branded processors support the AVX2 instruction set. The Celeron and Pentium-branded ones support only SSE4.1/4.2
+350 MHz base graphics clock rate
+No L4 cache (eDRAM).
+A release date of January 3, 2017
+
+Kaby Lake-X processors are modified versions of Kaby Lake-S processors that fit into the LGA 2066 socket. However, they can't take advantage of the unique features of the platform.
+
+
+==== 8th generation ====
+
+
+===== Coffee Lake =====
+
+Coffee Lake is a codename for the eighth generation Intel Core family and was launched in October 2017. For the first time in the ten-year history of Intel Core processors, the Coffee Lake generation features an increase in core counts across the desktop lineup of processors, a significant drive of improved performance versus previous generations despite similar per-clock performance.
+Coffee Lake features largely the same CPU core and performance per MHz as Skylake/Kaby Lake. Features specific to Coffee Lake include:
+
+Following similar refinements to the 14 nm process in Skylake and Kaby Lake, Coffee Lake is the third 14 nm process refinement ("14nm++") and features increased transistor gate pitch for a lower current density and higher leakage transistors which allows higher peak power and higher frequency at the expense of die area and idle power.
+Coffee Lake will be used in conjunction with the 300-series chipset and is incompatible with the older 100- and 200-series chipsets.
+Increased L3 cache in accordance to the number of cores
+Increased turbo clock speeds across i5 and i7 CPUs models (increased by up to 200 MHz)
+Increased iGPU clock speeds by 50 MHz
+DDR4 memory support updated for 2666 MHz (for i5 and i7 parts) and 2400 MHz (for i3 parts); DDR3 memory is no longer supported
+
+
+===== Amber Lake =====
+
+Amber Lake is a refinement over the low power Mobile Kaby Lake CPUs.
+
+
+===== Whiskey Lake =====
+
+Whiskey Lake is Intel's codename for the third 14 nm Skylake process-refinement, following Kaby Lake Refresh and Coffee Lake. Intel announced low power mobile Whiskey Lake CPUs availability on August 28, 2018. It has not yet been advertised whether this CPU architecture contains hardware mitigations for Meltdown/Spectre class vulnerabilities—various sources contain conflicting information. Unofficially it was announced that Whiskey Lake has hardware mitigations against Meltdown and L1TF while Spectre V2 requires software mitigations as well as microcode/firmware update.
+
+
+===== Cannon Lake =====
+
+Cannon Lake (formerly Skymont) is Intel's codename for the 10 nanometer die shrink of the Kaby Lake microarchitecture. As a die shrink, Cannon Lake is a new process in Intel's "process–architecture–optimization" execution plan as the next step in semiconductor fabrication. Cannon Lake are the first mainstream CPUs to include the AVX-512 instruction set. In comparison to the previous generation AVX2 (AVX-256), the new generation AVX-512 most notably provides double the width of data registers and double the number of registers. These enhancements would allow for twice the number of floating point operations per register due to the increased width in addition to doubling the overall number of registers, resulting in theoretical performance improvements of up to four times the performance of AVX2.
+
+
+==== 9th generation ====
+
+
+===== Skylake =====
+
+The 9th generation Coffee Lake CPUs are updated versions of previous Skylake X-Series CPUs with clockspeed improvements.
+
+
+===== Coffee Lake Refresh =====
+
+The 9th generation Coffee Lake CPUs were released in the fourth quarter of 2018. They include hardware mitigations against certain Meltdown/Spectre vulnerabilities.
+For the first time in Intel consumer CPU history, these CPUs support up to 128 GB RAM.
+
+
+==== 10th generation ====
+
+
+===== Cascade Lake =====
+
+Cascade Lake X-Series CPUs are the 10th generation versions of the previous Skylake X-Series CPUs. They offer minor clockspeed improvements and a highly reduced price.
+
+
+===== Ice Lake =====
+
+Ice Lake is codename for Intel's 10th generation Intel Core processors, representing an enhancement of the 'architecture' of the preceding generation Kaby Lake/Cannon Lake processors (as specified in Intel's process–architecture–optimization execution plan). As the successor to Cannon Lake, Ice Lake uses Intel's newer 10 nm+ fabrication process, and is powered by the Sunny Cove microarchitecture.
+Ice Lake are the first Intel CPUs to feature in-silicon mitigations for the hardware vulnerabilities discovered in 2017, Meltdown and Spectre. These side-channel attacks exploit branch prediction's use of speculative execution. These exploits may cause the CPU to reveal cached private information which the exploiting process is not intended to be able to access as a form of timing attack.
+
+
+===== Comet Lake =====
+
+Comet Lake is Intel's codename for the fourth 14 nm Skylake process-refinement, following Whiskey Lake. Intel announced low power mobile Comet Lake CPUs availability on August 21, 2019.
+
+
+===== Comet Lake Refresh =====
+
+
+===== Amber Lake Refresh =====
+
+
+==== 11th generation ====
+
+
+===== Tiger Lake =====
+
+Launched on September 2, 2020.
+
+All models support DDR4-3200 memory
+All models support 20 reconfigurable PCI Express 4.0 lanes, allowing x16 Gen 4 link for discrete GPU and x4 Gen 4 link for M.2 SSDs
+
+
+===== Rocket Lake =====
+
+Rocket Lake is a codename for Intel's desktop x86 chip family based on the new Cypress Cove microarchitecture, a variant of Sunny Cove (used by Intel's Ice Lake mobile processors) backported to the older 14 nm process. The chips are marketed as "Intel 11th generation Core". Launched March 30, 2021.
+
+All CPUs listed below support DDR4-3200 natively. The Core i9 K/KF processors enable a 1:1 ratio of DRAM to memory controller by default at DDR4-3200, whereas the Core i9 non K/KF and all other CPUs listed below enable a 2:1 ratio of DRAM to memory controller by default at DDR4-3200 and a 1:1 ratio by default at DDR4-2933.
+All CPUs support up to 128 GiB of RAM in dual channel mode
+Core i9 CPUs (except 11900T) support Intel Thermal Velocity Boost technology
+
+
+==== 12th generation ====
+
+Alder Lake is Intel's codename for the 12th generation of Intel Core processors based on a hybrid architecture utilizing Golden Cove high-performance cores and Gracemont power-efficient cores.
+
+It is fabricated using Intel's Intel 7 process, previously referred to as Intel 10 nm Enhanced SuperFin (10ESF).
+
+Intel officially announced 12th Gen Intel Core CPUs on October 27, 2021, and was launched to the market on November 4, 2021.
+
+
+==== 13th generation ====
+
+Raptor Lake is Intel's codename for the 13th generation of Intel Core processors and the second generation based on a hybrid architecture.
+
+It is fabricated using an improved version of Intel's Intel 7 process. Intel launched Raptor Lake on October 22, 2022.
+
+All CPUs support up to DDR5 4800 and 192 GiB of RAM
+13600 and better support DDR5 5600
+13500 and lower support DDR5 4800
+Intel 600 and 700 chipset support with LGA 1700
+Intel 600 Series chipsets require BIOS update to achieve support for Raptor Lake-S
+First 6 GHz processor (13900KS)
+By default, Core i9 13900KS achieves 6.0 GHz only when using Thermal Velocity Boost with sufficient power and cooling.
+
+
+==== 14th generation ====
+
+Raptor Lake Refresh is Intel's codename for the 14th generation of Intel Core processors. It is a refresh and based on the same architecture of the 13th generation with clock speeds of up to 6.2 GHz on the Core i9 14900KS, 6 GHz on the Core i9 14900K and 14900KF, 5.6 GHz on the Core i7 14700K and 14700KF, and 5.3 GHz on the Core i5 14600K and 14600KF as well as UHD Graphics 770 on non-F processors. They are still based on the Intel 7 process node. Introduced on October 17, 2023, these CPUs are designed for the LGA 1700 socket, which allows for compatibility with 600 and 700 series motherboards. It is the last generation CPUs to use the Intel Core i3, i5, i7 and i9 naming scheme as Intel announced that they will be dropping the "i" prefix for future Intel Core processors in 2023.
+The 14th generation CPU does not feature any major architectural changes over Raptor Lake, but does feature some minor improvements. The 14th generation CPU was widely criticized as a last-ditch effort to beat AMD's Zen 4 with 3D V-Cache Intel's desktop version of the next generation architecture, Meteor Lake, was cancelled and the Arrow Lake architecture was not yet ready for release.
+In addition to the Raptor Lake-S Refresh desktop processors, Intel also launched 14th gen Raptor Lake-HX Refresh mobile processors in January 2024.
+
+
+=== Core and Core Ultra series ===
+Starting with the Meteor Lake mobile series launched in December 2023 (with the exception of Raptor Lake-HX Refresh), Intel introduced a new naming system for its new and upcoming processors. The numbers 3, 5, 7 and 9 which denote tiers are still used, but the letter 'i' is dropped, and there is a new "Core Ultra" sub-brand. Like AMD with their Ryzen 7000 mobile series and later processors, Intel now refreshes older architectures to be sold as more affordable mainstream processors while the latest architectures are released as "premium" products, under the Core Ultra brand.
+This new naming system also cuts the number of model number digits down from 4-5 to 3-4, e.g. Core 1xx series instead of Core 8xxx or 14xxx series.
+Intel no longer refers to iterations of product series under "nth generation" anymore, instead using "Series n". Otherwise the latest series launched in December 2023 would be called 15th generation.
+Compared to the Core processors, the Core Ultra processors introduced more advanced AI technologies such as NPU.
+
+
+==== Series 1 ====
+The Series 1 of Core processors consists of the Raptor Lake-U Refresh mobile series released January 2024 under the Core brand, and the Meteor Lake-U/H mobile series released December 2023 under the Core Ultra brand.
+
+
+===== Meteor Lake =====
+
+Meteor Lake is Intel's codename for the first generation of Intel Core Ultra mobile processors, and was officially launched on December 14, 2023. It is the first generation of Intel mobile processors to use a chiplet architecture which means that the processor is a multi-chip module. Tim Wilson led the system on a chip development for this generation microprocessor.
+
+
+====== Process technology ======
+Due to its Multi-Chip Module (MCM) construction, Meteor Lake can take advantage of different process nodes that are best suited to the use case. Meteor Lake is built using four different fabrication nodes, including both Intel's own nodes and external nodes outsourced to fabrication competitor TSMC. The "Intel 4" process used for the CPU tile is the first process node in which Intel is utilising extreme ultraviolet (EUV) lithography, which is necessary for creating nodes 7nm and smaller. The interposer base tile is fabricated on Intel's 22FFL, or "Intel 16", process. The 22FFL Fin Field-Effect Transistor (FinFET) Low-power node, first announced in March 2017, was designed for inexpensive low power operation. The interposer base tile is designed to connect tiles together and allow for die-to-die communication which does not require the most advanced, expensive nodes so an older, inexpensive node can be used instead.
+
+
+====== Mobile processors ======
+Meteor Lake-H
+155H, 165H, and 185H support P-core Turbo Boost 3.0 running at the same frequency as Turbo Boost 2.0.
+
+Meteor Lake-U
+The integrated GPU is branded as "Intel Graphics" but still use the same GPU microarchitecture as "Intel Arc Graphics" on the H series models.
+All models support DDR5 memory except 134U and 164U.
+
+
+====== Processors for Internet of Things (IoT) devices and embedded systems (Meteor Lake-PS) ======
+High-power
+155HL and 165HL support P-core Turbo Boost 3.0 running at the same frequency as Turbo Boost 2.0.
+
+Low-power
+The integrated GPU is branded as "Intel Graphics" but still use the same GPU microarchitecture as "Intel Arc Graphics" on the high-power models.
+
+
+==== Series 2 ====
+
+
+===== Lunar Lake =====
+
+
+====== Mobile processors ======
+
+
+===== Arrow Lake =====
+
+Arrow Lake is Intel’s codename for the second generation Core Ultra processors. Announced on October 10, 2024, Arrow Lake is the first series of desktop Intel processors not to feature a monolithic design, instead adopting the chiplet design used on Meteor Lake. Intel primarily markets this product as being on-par with Raptor Lake in performance whilst being much more power efficient. The processors use the LGA 1851 socket with the 800 series chipset. It also represented a shift in branding, from the Intel Core 'i' series branding to the new 'Intel Core Ultra' branding for Intel's desktop processors.
+Arrow Lake features multiple new architectural innovations over the previous generation Raptor Lake desktop processors, such as utilizing a chiplet-based 'tile' design, with the flagship 285K processor having six tiles, including a compute tile, SoC tile, graphics tile, I/O tile, and a filler tile. All tiles are placed over an interposer base tile, packaged via Intel's Foveros Technology. Most of Arrow Lake is also built using TSMC's process nodes, except the base tile built using Intel's 22nm node. Arrow Lake is also the first Intel desktop processor lineup to feature an NPU, with each processor containing an NPU capable of up to 13 trillion operations per second (TOPS).
+Arrow Lake released on October 24, 2024, to mixed reviews due to its lack of generational performance uplift or even performance regression in some cases. Many reviewers also noticed that the processors had multiple bugs at launch, and inconsistent performance caused by certain BIOS configurations. Intel addressed this issue via a series of microcode and Windows updates released through December 2024 and January 2025, aiming to improve performance and to fix bugs with the platform, although some reviewers noticed no satisfactory gains, and sometimes even further regressions caused by the microcode update.
+In addition to the Core Ultra 200S Arrow Lake desktop processors, Intel also announced the Core Ultra 200H, Core Ultra 200HX, and Core Ultra 200U Arrow Lake processors for mobile at CES 2025.
+
+
+====== Desktop processors ======
+Arrow Lake-S
+
+
+==== Series 3 ====
+
+
+===== Panther Lake =====
+
+
+===== Wildcat Lake =====
+
+
+==== Series 4 ====
+
+
+===== Nova Lake =====
+
+
+== Reception ==
+
+
+=== Speculative execution CPU vulnerabilities ===

@@ -1,0 +1,80 @@
+Pegasus Airlines (Turkish: Pegasus Hava Taşımacılığı A.Ş.; BİST: PGSUS), sometimes stylized as flypgs, is a Turkish low-cost airline headquartered in the Kurtköy area of Pendik, Istanbul. Its primary operating base is Sabiha Gökçen International Airport, with additional bases across Turkey. As of October 2026, the airline serves 161 destinations in 57 countries across Europe, Asia and North Africa.
+Established in 1989 as an inclusive-tour charter airline in partnership with Aer Lingus, Pegasus commenced flight operations in 1990. The airline was acquired by Esas Holding in 2005 and subsequently adopted a low-cost business model. As of June 2026, Pegasus operated a fleet of 131 aircraft, primarily comprising members of the Airbus A320neo family.
+In December 2025, Pegasus announced an agreement to acquire Czech Airlines and its subsidiary Smartwings for €154 million, including related receivables. The acquisition was completed on 1 October 2026 following the receipt of the necessary regulatory approvals. The combined airline group has more than 175 aircraft, with Smartwings continuing to operate under its existing brand.
+
+
+== History ==
+
+
+=== Foundation and early years ===
+On 1 December 1989, two businesses, Net and Silkar, partnered with Aer Lingus to create an inclusive tour charter airline called Pegasus Airlines. Flights began on 15 April 1990 with two Boeing 737-400s. Four months after the launch, Iraq invaded Kuwait, and the seven-month occupation that followed had a serious effect on Turkish tourism. By 1992, tourists began returning to the country, and Pegasus grew with the acquisition of a third 737-400. The airline leased two more Airbus A320s to meet summer demand.
+Aer Lingus and Net sold their shares in the company in 1994 to Istanbul-based Yapı Kredi, bringing Pegasus under Turkish ownership.
+On 4 September 1997, Pegasus placed an order for one 737-400 and one 737-800 from Boeing Commercial Airplanes, making it the first Turkish carrier to place an order for the Boeing 737 Next Generation. The airline also signed lease agreements for a further 10 737-800s from ILFC.
+In January 2005, Esas Holding purchased Pegasus Airlines and appointed Ali Sabancı as chairman. Two months later, Pegasus switched from charter operations to a low-cost model. In November 2005, Pegasus placed an order for 12 new 737-800s from Boeing, which was backed up with an order for a further 12 737-800s in November 2008. The second order could be converted to the 149-seat 737-700 or the 215-seat 737-900 depending on demand.
+In 2007, Pegasus had a domestic market share of 15%, which grew to 27% in 2013. In 2019, it carried a total of 29.87 million passengers.
+
+
+=== Development since 2010 ===
+In November 2011, Air Berlin and Pegasus Airlines launched Air Berlin Turkey, to serve the charter market between Germany and Turkey. The new airline was absorbed into Pegasus Airlines on 31 March 2013.
+In 2012, Pegasus Airlines, the second-largest airline in Turkey, signed an agreement for up to 100 Airbus A320neo family aircraft, including firm orders for 57 A320neos and 18 A321neos. Pegasus became a new Airbus customer and the first Turkish airline to order the A320neo. This was the largest single commercial aircraft order ever placed by an airline in Turkey at that time and was announced on 18 December 2012 at a ceremony attended by Binali Yıldırım, the Turkish Minister of Transport. In June 2012, Pegasus Airlines bought 49% of the Kyrgyz airline Air Manas. On 22 March 2013, Air Manas operated its first flight under the brand name Pegasus Asia.
+The company offered 34.5% of its shares to the public. The shares began trading on Borsa Istanbul as BİST: PGSUS on 26 April 2013.
+In October 2016, Pegasus Airlines announced it was offering three of its aircraft on the ACMI and leasing markets, citing a sharp decline in passenger numbers.
+On 5 February 2020, Pegasus Airlines Flight 2193 overran the runway in the airline's first fatal accident. After the crash, former employees alleged that the airline prioritised sales over safety, pressured staff, and dismissed employees without explanation or severance. They also alleged that short turnaround times led to rushed safety checks and compromised hygiene, and that flights exceeded legal limits.
+In 2022, Pegasus Airlines experienced a data breach that exposed over 6.5 TB of data, including a number of internal passwords and the personal information of flight crew. The breach involved a publicly accessible Amazon S3 storage bucket used by PegasusEFB, its electronic flight bag system. The breach affected Turkish Airlines and Air Manas, who also used PegasusEFB. The airline faced a possible $183,000 fine from the Turkish Data Protection Authority.
+Pegasus ranked fifth worst for flight delays from UK airports in 2022. AirHelp ranked Pegasus sixth from the bottom in its 2024 airline rankings.
+Customers reported long flight delays and difficulty obtaining compensation.
+In March 2022, Pegasus announced that Güliz Öztürk would become chief executive officer with effect from 1 May 2022, succeeding Mehmet T. Nane, who became vice-chairperson of the board; Öztürk was the first woman to serve as CEO of an airline in Turkish civil aviation. Esas Holding has remained the airline's controlling shareholder since the flotation; H. Çağatay Özdoğru, Esas Holding's chief executive, served as vice-chairman of the Pegasus board from December 2006 to September 2022 and rejoined the board in August 2023.
+Pegasus Airlines continues to operate flights to Russia despite its invasion of Ukraine and the resulting international sanctions. While most Western airlines have ceased operations in or over Russian airspace, Pegasus maintains its routes, aligning with Turkey’s close diplomatic and economic ties to Moscow. This includes contributing to government-backed efforts to support Russian tourism by allocating significant resources, such as 500,000 seats, for Russian passengers.
+In December 2025, Pegasus announced that it had signed an agreement to acquire Smartwings and its parent company Czech Airlines in a deal worth €154 million.
+
+
+== Corporate affairs ==
+
+
+=== Business trends ===
+Pegasus Airlines reports the following figures for financial years ending on 31 December:
+
+
+=== Cabin ===
+Pegasus Airlines operates a one-class interior configuration on all of its aircraft. The airline sells food and beverages through its Flying Cafe service. Pegasus is also considering installing in-flight entertainment and charging for headphones (currently, only overhead screens are available on selected 737-800s, and they only display a computer-generated map showing the flight's progress). All new Boeing 737-800s which arrived after November 2011 have Boeing Sky Interior.
+
+
+=== Training and maintenance ===
+Unlike most low-cost carriers, Pegasus runs its own flight crew training centre and maintenance organisation, Pegasus Technic. Both centres are fully licensed and are used to train new staff members both on the ground and in the air.
+
+
+=== Sponsorships ===
+Pegasus Airlines was one of the official sponsors of Nef Stadium, the stadium of Turkish football club Galatasaray S.K. from 2011 to 2013.
+
+
+== Destinations ==
+
+As of July 2024, Pegasus operated flights to 148 destinations in 53 countries across Europe, Asia and North Africa.
+
+
+=== Codeshare agreements ===
+Pegasus Airlines has codeshare agreements with the following airlines:
+
+
+=== Interline agreements ===
+Pegasus Airlines has interline agreements with the following airlines:
+
+
+== Fleet ==
+
+
+=== Current fleet ===
+As of August 2025, Pegasus Airlines operates the following aircraft:
+
+
+=== Former fleet ===
+Pegasus Airlines previously operated the following aircraft types:
+
+
+== Incidents and accidents ==
+On 10 March 2010, Pegasus Airlines Flight 361, an Airbus A319 operated by IZair on a ferry flight, made an emergency landing at Frankfurt Airport, Germany after a malfunction in the nose gear. The flight landed safely but blew both front nose gear tires. The airport closed runway 07R/25L for three hours to allow recovery.
+On 7 February 2014, Pegasus Airlines Flight 751, a Boeing 737, was the target of an attempted hijacking by Ukrainian passenger Artem Kozlov who claimed he had a bomb on board. The passenger demanded to be flown to Sochi, the host city of the 2014 Winter Olympics, where the opening ceremony was taking place. The plane landed safely in Istanbul.
+On 13 January 2018, Pegasus Airlines Flight 8622, a Boeing 737-800 (registration TC-CPF) from Ankara Esenboğa Airport, Ankara to Trabzon Airport, veered off the wet runway at Trabzon, slid down a steep slope, and became stuck in the mud above the Black Sea. All 168 people on board survived and there were no reported injuries. The aircraft sustained substantial damage.
+On 7 January 2020, Pegasus Airlines Flight 747, a Boeing 737-800 (registration TC-CCK), overran the runway on landing at Istanbul Sabiha Gökçen International Airport (IATA: SAW), causing substantial damage to the aircraft. All 164 people on board evacuated via slides. There were no injuries, and the aircraft was repaired.
+On 5 February 2020, Pegasus Airlines Flight 2193, a Boeing 737-800 (registration TC-IZK), overran the runway on landing at Istanbul Sabiha Gökçen International Airport (IATA: SAW). The fuselage broke into three segments and an engine caught fire. Three passengers were killed and 179 occupants were injured.
+On 26 January 2021, Pegasus Airlines Flight 939, an Airbus A320-251N, touched down on runway 15 at Basel Mulhouse-Freiburg EuroAirport with the nose landing gear rotated 90 degrees. The nose gear tyres ruptured on landing.
