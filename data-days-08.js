@@ -1,0 +1,27 @@
+// Exact dates from Wikidata (CC0) for the atlas entries, month 08: [kind, Wikidata id, year, what happened]
+(window.DAYS = window.DAYS || {})["08"] = {
+"0801": [["airline",187854,1946,"founded"],["airline",213140,1951,"founded"],["airline",192459,2014,"founded"],["airline",512468,1947,"founded"],["company",187854,1946,"founded"],["company",213140,1951,"founded"],["company",512468,1947,"founded"],["founder",171556,1936,"born"],["founder",5396,1936,"died"]],
+"0802": [["founder",34286,1922,"died"]],
+"0805": [["company",156238,1882,"founded"],["founder",313304,1991,"died"]],
+"0806": [["brand",402880,1993,"founded"]],
+"0807": [["brand",108043774,2017,"founded"],["founder",181,1966,"born"],["mascot",1137445,2013,"released"]],
+"0810": [["company",62621,1937,"founded"],["founder",1770624,1997,"born"]],
+"0811": [["founder",717038,1957,"born"],["retail",117202,1863,"founded"]],
+"0812": [["founder",12908,1930,"born"],["founder",181282,1988,"died"]],
+"0813": [["founder",133544,1888,"born"]],
+"0815": [["founder",463877,1964,"born"],["retail",1508234,1915,"founded"]],
+"0816": [["founder",215959,1888,"died"]],
+"0817": [["founder",469269,1809,"died"]],
+"0818": [["company",3895,1949,"founded"],["founder",379396,1978,"born"],["founder",318044,1940,"died"]],
+"0819": [["company",105557,1969,"founded"],["founder",45661,1883,"born"]],
+"0820": [["retail",202210,1980,"founded"]],
+"0821": [["founder",92764,1973,"born"],["founder",314419,1947,"died"]],
+"0822": [["company",188822,1966,"founded"],["retail",533415,1966,"founded"]],
+"0824": [["founder",44430,1945,"born"]],
+"0825": [["food",11172466,1958,"founded"]],
+"0826": [["airline",995151,1988,"founded"],["airline",1156479,1936,"founded"]],
+"0827": [["founder",313074,1877,"born"]],
+"0828": [["company",53268,1937,"founded"],["company",155026,1907,"founded"],["founder",295218,1965,"born"],["retail",266572,1973,"founded"]],
+"0829": [["company",620875,1898,"founded"],["founder",310798,1959,"born"]],
+"0830": [["airline",131005,1933,"founded"],["brand",3245159,1993,"founded"]]
+};

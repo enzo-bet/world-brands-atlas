@@ -1,0 +1,26 @@
+// Exact dates from Wikidata (CC0) for the atlas entries, month 02: [kind, Wikidata id, year, what happened]
+(window.DAYS = window.DAYS || {})["02"] = {
+"0202": [["founder",17503525,1984,"born"]],
+"0203": [["airline",58707,1923,"founded"],["company",58707,1923,"founded"],["founder",60363,1935,"died"],["founder",60363,1859,"born"]],
+"0205": [["company",487292,1890,"founded"],["founder",222116,1840,"born"],["founder",219842,1878,"born"],["founder",335039,1943,"born"]],
+"0207": [["mascot",7673957,1994,"born"]],
+"0208": [["airline",300924,1995,"founded"],["company",52825,1988,"founded"],["mascot",259261,1980,"born"]],
+"0209": [["founder",77125,1846,"born"]],
+"0210": [["airline",406814,1986,"founded"],["company",181642,1909,"founded"]],
+"0211": [["airline",791093,2005,"founded"],["founder",8743,1847,"born"],["founder",207939,2010,"died"],["founder",3153,1934,"born"],["founder",150910,1931,"died"]],
+"0212": [["founder",298341,1948,"born"]],
+"0214": [["company",483938,1995,"founded"],["founder",607,1942,"born"]],
+"0216": [["food",1342581,1964,"founded"]],
+"0217": [["airline",211165,1988,"founded"],["company",211165,1988,"founded"],["founder",305177,1963,"born"],["founder",435716,1874,"born"]],
+"0218": [["company",17081612,2026,"premiered"],["founder",181282,1898,"born"]],
+"0219": [["airline",28344,1934,"founded"],["airline",49547426,2018,"founded"]],
+"0220": [["company",463094,1974,"founded"],["founder",311999,1993,"died"],["founder",167318,1927,"born"]],
+"0221": [["brand",271413,1969,"founded"],["company",713418,1987,"founded"]],
+"0223": [["brand",189021,1984,"founded"],["founder",218630,1965,"born"]],
+"0224": [["company",14647,1982,"founded"],["company",50595,1995,"founded"],["founder",19837,1955,"born"],["founder",92616,1954,"born"]],
+"0225": [["founder",71014,1899,"died"]],
+"0226": [["founder",156343,1829,"born"]],
+"0227": [["mascot",927144,2003,"founded"]],
+"0228": [["company",11463,1982,"founded"]],
+"0229": [["brand",245,2012,"released"],["brand",954124,1932,"founded"]]
+};

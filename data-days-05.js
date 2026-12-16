@@ -1,0 +1,28 @@
+// Exact dates from Wikidata (CC0) for the atlas entries, month 05: [kind, Wikidata id, year, what happened]
+(window.DAYS = window.DAYS || {})["05"] = {
+"0501": [["brand",207786,1997,"released"],["brand",1440151,1775,"founded"]],
+"0503": [["brand",666821,2011,"founded"],["company",30873,1989,"founded"]],
+"0505": [["mascot",7261112,2008,"founded"]],
+"0506": [["founder",193368,2026,"died"]],
+"0507": [["airline",727452,1934,"founded"],["airline",861197,1927,"founded"],["company",41187,1946,"founded"],["founder",57618112,1998,"born"]],
+"0508": [["founder",12091,1828,"born"]],
+"0509": [["company",188217,1950,"founded"]],
+"0510": [["brand",93894,2002,"founded"],["founder",242342,1948,"born"],["founder",327071,1818,"died"],["founder",560847,2024,"died"]],
+"0511": [["founder",379664,1932,"born"]],
+"0512": [["company",1418,1865,"founded"]],
+"0513": [["mascot",15304876,2013,"founded"],["retail",639075,1962,"founded"]],
+"0514": [["founder",36215,1984,"born"]],
+"0515": [["airline",1150302,1991,"founded"],["brand",186012,1997,"founded"],["company",38076,1940,"founded"],["company",170416,1891,"founded"],["company",186012,1997,"founded"]],
+"0516": [["airline",55075006,2018,"founded"]],
+"0517": [["food",2342897,1992,"began"],["founder",332591,1934,"born"]],
+"0518": [["brand",585537,1968,"founded"]],
+"0519": [["brand",47043,1974,"founded"],["brand",2743499,1894,"founded"],["founder",320109,1904,"died"]],
+"0520": [["airline",4548,1933,"founded"],["brand",390562,1999,"founded"],["brand",13422541,1982,"founded"],["company",4548,1933,"founded"],["founder",111956,1944,"born"],["mascot",7553590,2010,"released"]],
+"0521": [["airline",383707,1951,"founded"]],
+"0522": [["founder",370217,1984,"born"]],
+"0523": [["airline",141146,1923,"founded"],["founder",160278,1937,"died"]],
+"0524": [["airline",32436,1985,"founded"]],
+"0525": [["founder",447716,1919,"died"]],
+"0527": [["retail",1653985,1887,"founded"]],
+"0528": [["airline",83716,1936,"founded"],["brand",466985,1995,"founded"],["company",173941,1982,"founded"],["company",156578,1937,"founded"],["company",83716,1936,"founded"]]
+};

@@ -1,0 +1,25 @@
+// Exact dates from Wikidata (CC0) for the atlas entries, month 11: [kind, Wikidata id, year, what happened]
+(window.DAYS = window.DAYS || {})["11"] = {
+"1101": [["brand",628189,1995,"released"],["retail",4054103,1993,"founded"]],
+"1103": [["founder",347418,1962,"born"]],
+"1104": [["airline",1350144,2005,"founded"]],
+"1106": [["company",739000,1986,"founded"],["founder",215284,1968,"born"]],
+"1107": [["airline",153571,2006,"founded"],["brand",7663600,2005,"founded"],["mascot",3039850,1965,"founded"]],
+"1108": [["founder",302817,1986,"born"]],
+"1110": [["mascot",579840,2007,"released"]],
+"1111": [["airline",108251249,2020,"founded"]],
+"1112": [["company",860580,1998,"founded"]],
+"1113": [["company",679322,1988,"founded"]],
+"1114": [["airline",948500,1996,"founded"],["company",928831,1990,"founded"],["company",156376,2004,"founded"]],
+"1115": [["company",234021,1886,"founded"],["company",550258,1969,"founded"]],
+"1116": [["airline",32491,1920,"founded"],["company",32491,1920,"founded"]],
+"1117": [["brand",689141,2025,"premiered"],["company",27530,1998,"founded"],["founder",313304,1906,"born"]],
+"1118": [["mascot",22917333,2115,"released"]],
+"1119": [["founder",193368,1938,"born"],["founder",335552,1976,"born"],["retail",3562323,1986,"founded"]],
+"1120": [["brand",237757,2000,"released"]],
+"1122": [["airline",208033,1993,"founded"]],
+"1125": [["company",329347,1991,"founded"],["retail",701755,1907,"founded"]],
+"1126": [["founder",2581759,1876,"born"]],
+"1129": [["founder",468334,1993,"died"]],
+"1130": [["brand",217599,1959,"founded"],["founder",160518,1869,"born"],["retail",217599,1959,"founded"]]
+};

@@ -1,0 +1,26 @@
+// Exact dates from Wikidata (CC0) for the atlas entries, month 10: [kind, Wikidata id, year, what happened]
+(window.DAYS = window.DAYS || {})["10"] = {
+"1001": [["airline",381563,1988,"began"],["brand",483971,2006,"founded"],["company",81230,1847,"founded"],["company",157064,1948,"founded"],["food",5763622,1908,"founded"],["founder",214826,1881,"born"],["retail",6777917,2007,"founded"]],
+"1002": [["brand",223127,1981,"founded"],["company",223127,1981,"founded"],["founder",289571,1949,"born"],["founder",464497,1948,"born"]],
+"1003": [["company",210047,1953,"founded"],["founder",310845,1999,"died"]],
+"1004": [["company",188326,1947,"founded"],["company",217493,2004,"founded"]],
+"1005": [["brand",861126,1992,"founded"],["company",35476,1983,"founded"],["founder",19837,2011,"died"],["founder",319648,1902,"born"],["founder",92765,1996,"died"]],
+"1006": [["airline",192653,1923,"founded"],["founder",262367,1846,"born"]],
+"1007": [["airline",181912,1919,"founded"],["company",467752,1983,"founded"],["founder",2581759,1950,"died"]],
+"1008": [["airline",849910,1929,"founded"],["hotel",1141173,1993,"founded"]],
+"1011": [["founder",76614,1884,"born"],["founder",705525,1967,"born"],["founder",471472,1976,"born"],["founder",3752663,1905,"born"]],
+"1012": [["brand",568384,1957,"founded"]],
+"1014": [["founder",296647,1939,"born"],["founder",311003,1946,"born"]],
+"1015": [["airline",69906,1932,"founded"],["founder",162005,2018,"died"]],
+"1016": [["company",7414,1923,"founded"]],
+"1018": [["founder",8743,1931,"died"],["mascot",5365273,2010,"founded"]],
+"1021": [["airline",726813,1961,"founded"],["founder",23810,1833,"born"],["founder",297804,1922,"born"]],
+"1022": [["brand",79576,2008,"founded"],["founder",111956,2022,"died"],["retail",1688786,2009,"founded"]],
+"1023": [["founder",222116,1921,"died"],["founder",313709,1817,"born"]],
+"1024": [["founder",159694,1957,"died"]],
+"1026": [["founder",212446,1972,"died"]],
+"1027": [["founder",61237,1974,"died"]],
+"1028": [["founder",5284,1955,"born"],["founder",172724,1930,"born"],["founder",76694,1979,"born"],["mascot",1545315,1981,"began"]],
+"1030": [["founder",12091,1910,"died"]],
+"1031": [["company",212405,1837,"founded"]]
+};
